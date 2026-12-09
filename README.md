@@ -5,15 +5,13 @@ Twinkle can chat with you, remember people long-term, send messages, and manage 
 
 ![Workflow](assets/workflow.png)
 
-## 📸 Demo
+## See a chat and its task list
 
-### Chatting with Twinkle (replies in Bangla 🇧🇩)
-![Chat demo](assets/chat-demo.jpg)
+| Bangla chat | Google Tasks |
+| --- | --- |
+| [![Twinkle chatting in Bangla](assets/chat-demo.jpg)](assets/chat-demo.jpg) | [![Tasks created in Google Tasks](assets/google-tasks.jpg)](assets/google-tasks.jpg) |
 
-### Tasks managed by Twinkle in Google Tasks
-<p align="center">
-  <img src="assets/google-tasks.jpg" alt="Google Tasks created by Twinkle" width="320">
-</p>
+[Inspect the n8n workflow](workflows/twinkle-ai-assistant.json) · [Read the setup guide](docs/setup.md)
 
 ## 🚀 Features
 
