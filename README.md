@@ -5,6 +5,10 @@ Twinkle can chat with you, remember people long-term, send messages, and manage 
 
 ![Workflow](assets/workflow.png)
 
+[![A chat in English and Bangla, then a list of jobs the assistant can do.](media/brag.gif)](media/brag.mp4)
+
+[Watch the video with sound](media/brag.mp4)
+
 ## See a chat and its task list
 
 | Bangla chat | Google Tasks |
